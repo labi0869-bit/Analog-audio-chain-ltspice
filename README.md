@@ -18,6 +18,7 @@ A three-stage analog audio system designed and simulated in **LTspice**. It take
 | Analysis | Transient (20 s) |
 
 ---
+## Project Files Link : https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd.in%2FgYhE3uC5&urlhash=5_W0&mt=IQv9u_AIrH_FVDwM0SjZqZK884vbcSg3M4jrD4vFzMdzsek38Y5z0kOUaSdJas4VvpeVLI73jztBrqJKqA-lbIFysn6EbDL3OTi4IkXdoUAp1oTutpblxBYyUXGWrlBF0vGBqoLWkKlU7p11ltiueWoDhrbRStmvcMGAg7PzKKGdqBcaYr2ZfYEGpQfucRluhrASUD-9GkX6hYEI65sEyqo&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_creator_profile_all_content_view%3Bo%2FlOD3lSQ26pAbhJ0vlbgg%3D%3D
 
 ## Signal Chain
 
